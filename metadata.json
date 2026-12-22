@@ -1,0 +1,6 @@
+{
+  "name": "Jafric.com (JAFRIC86SACCOPLATFORM)",
+  "description": "Multi-tenant SACCO & Welfare Group Management Platform featuring immutable double-entry ledgers, employer check-off processing, pro-rata guarantor release, and white-label governance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
